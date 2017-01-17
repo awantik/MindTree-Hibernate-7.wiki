@@ -15,5 +15,6 @@
 16. HCQL  
 17. Criteria, Restrictions, Projections 
 18. Named Query 
-19. Hibernate Interceptors 
+19. Hibernate Interceptors
+19. Spring Hibernate Integration 
 20. NoSQL Integration 
