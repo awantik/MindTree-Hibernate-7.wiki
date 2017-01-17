@@ -19,6 +19,11 @@ Valid username in database for collection.
 ###hibernate.connection.password
 Password required to connect
 
+###hbm2ddl.auto
+update - will create table if not present.
+create - will create table no matter what.
 
+###mapping class
+Here we mention the classes that we want to map to database.
 
 
