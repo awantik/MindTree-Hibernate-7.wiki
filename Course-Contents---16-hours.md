@@ -1,9 +1,9 @@
-1. Introduction  
-2. Custom Annotation  
+1. Introduction  _Done_
+2. Custom Annotation  _Done_
+6. get/load/save/persist _Done_
 3. Mapping ( One-to-One, Many-to-Many, One-to-Many ) 
 4. Working with Objects 
 5. MappedBy
-6. get/load/save/persist 
 8. Query Mapped Objects 
 9. Compounded Primary Keys 
 10. Secondary Table 
