@@ -10,10 +10,10 @@
 11. Mapping Super Class _Done_
 12. Mapping Collections _Done_
 13. Caching _Done_
-14. Transactions 
-15. HQL 
-16. HCQL  
-17. Criteria, Restrictions, Projections 
+14. Transactions _Done_
+15. HQL _Done_
+16. HCQL  _Done_
+17. Criteria, Restrictions, Projections _Done_
 18. Named Query 
 19. Hibernate Interceptors
 19. Spring Hibernate Integration 
