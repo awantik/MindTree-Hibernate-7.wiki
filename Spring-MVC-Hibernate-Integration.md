@@ -4,16 +4,17 @@
 * Many other features.
 * Since it interacts with database, what we want to learn here is how to make spring interact with database.
 
-Steps to Create SpringMVC Project
+##Steps to Create SpringMVC Project
 ###Create the following package -
+
 The first two are closer to database. 
   1. DAO  - Talks to hibernate, uses hibernate session functions for all CURD operations.
   2. Model  - Contains all models. Models are class definitions, where their tables will be created in database. 
 
 **The last two are closer to web application**
 
-  3. Controller - Provides controller functionalities
-  4. Service - But, we need to provide services for the models. Possible services can be CURD operations. 
+  3. Controller - Provides controller functionalities. Controllers sends the CURD message to right service class.
+  4. Service - But, we need to provide services for the models. Possible services can be CURD operations. Service class interacts with DAO. 
 
 ###DAO
 * DAO needs to talk to Hibernate.
