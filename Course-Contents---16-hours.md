@@ -14,7 +14,7 @@
 15. HQL _Done_
 16. HCQL  _Done_
 17. Criteria, Restrictions, Projections _Done_
-18. Named Query 
-19. Hibernate Interceptors
+18. Named Query _Done_
+19. Hibernate Interceptors _Done_
 19. Spring Hibernate Integration 
 20. NoSQL Integration 
