@@ -124,3 +124,20 @@
 		</properties>
 	</persistence-unit>
     </persistence>
+
+###Save() in Hibernate ORM
+
+    	TransactionManager tm = com.arjuna.ats.jta.TransactionManager
+				.transactionManager();
+	EntityManagerFactory emf = Persistence
+				.createEntityManagerFactory("MyPersistence");
+	EntityManager em = emf.createEntityManager();
+
+        tm.begin();
+	em.joinTransaction();
+	em.persist(obj1);
+	em.persist(obj2);
+
+	tm.commit();
+	em.clear();
+
