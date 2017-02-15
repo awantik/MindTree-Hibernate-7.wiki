@@ -26,6 +26,8 @@
 ###Applications
 * Bid Data
 * CMS
+  Store Blog, author, comments etc. Number of comments are ever growing. SQL databases makes the solution quite complecated.
 * Social Infra
 * Data Storage
 
+. 
