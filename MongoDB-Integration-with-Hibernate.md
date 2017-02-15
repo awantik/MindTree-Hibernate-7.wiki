@@ -84,3 +84,15 @@
 		</dependency>
 	</dependencies>
 
+###Hibernate OGM
+* This is Java Persistence API for NoSQL Databases. More of a standardization. 
+* This supports association, sub-classes, queries etc.
+* MongoDB is just one NoSQL database, there can be many. Hibernate OGM provides one standard way to access any of the NoSQL databases.
+* Hibernate OGM supports wide range of dialects such as 
+  - Key/Value ( Infinispan, EhCache )
+  - Document ( MongoDB )
+  - Graph: ( Neo4j )
+* Rich query capabilities
+  - JP-QL
+  - full text queries
+ 
